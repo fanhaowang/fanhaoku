@@ -1,17 +1,20 @@
 螺絲粉臺灣現貨購買：
 https://www.jenhome.com.tw/lsf/
 好歡螺紫色原味螺螄粉原裝進口
-https://www.jenhome.com.tw/uploads/allimg/20260908/1-260ZQ34204364.jpg
+<img width="580" height="580" alt="1-260ZQ34204364" src="https://github.com/user-attachments/assets/2e2ef562-5145-47a0-8202-cca11e9f726f" />
 李子柒螺螄粉原裝進口
-https://www.jenhome.com.tw/uploads/allimg/20260908/1-260ZQH005456.jpg
+<img width="600" height="600" alt="1-260ZQH005456" src="https://github.com/user-attachments/assets/f8781a20-b409-4e7b-9280-3ac9790f838f" />
 好歡螺加辣加臭400g
-https://www.jenhome.com.tw/uploads/allimg/20260908/1-260ZQ60012E7.jpg
+<img width="800" height="800" alt="1-26111R004302c" src="https://github.com/user-attachments/assets/85d6ce36-d046-43e6-ad8b-b03d38d93258" />
 李子柒螺螄粉加辣加臭400g大陸正品
-https://www.jenhome.com.tw/uploads/allimg/20260908/1-260ZQ53KU94.jpg
+<img width="800" height="800" alt="1-26111R005055R" src="https://github.com/user-attachments/assets/b9e0c309-6d89-490f-84c2-8eb770551d71" />
+
 【螺霸王螺螄粉-現貨批發】 經典原味330g 日期新鮮
-https://www.jenhome.com.tw/uploads/allimg/20260908/1-260ZR02634427.jpg
+<img width="800" height="800" alt="1-26111R00540643" src="https://github.com/user-attachments/assets/41c64eb2-2cf3-465b-8bf3-9328bfa236b5" />
+
 臭寶螺蛳粉 爆爆濃湯 臭寶臭豆腐螺蛳粉
-https://www.jenhome.com.tw/uploads/allimg/20260908/1-260ZQG31S05.jpg
+<img width="800" height="800" alt="02" src="https://github.com/user-attachments/assets/9c0cad3b-8bdd-4c9b-a900-56ee0f3b8fa1" />
+
 凈含量：300g / 袋（幹米粉 100g，配料 200g）
 
 產地：廣西柳州
